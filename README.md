@@ -17,7 +17,7 @@ Dacă ai pornit copia de rezervă Android, baza de date a aplicației intră în
 
 ## Ce pleacă de pe telefon
 
-- **Spre magazine și comparatoare.** Aplicația deschide paginile produselor tale, ca un browser. Magazinul vede ce vede la orice vizită: adresa IP, modelul telefonului și limba. Comparatoarele pornite în Setări primesc numele sau codul produsului căutat. Pentru ele se aplică politicile lor.
+- **Spre magazine și comparatoare.** Aplicația deschide paginile produselor tale, ca un browser. Magazinul vede ce vede la orice vizită: adresa IP, modelul telefonului și limba. Comparatoarele pornite în Setări primesc numele sau codul produsului căutat. Le primesc și alte magazine online, când adaugi un produs și o dată pe săptămână, dacă „Alte magazine” e pornit în Setări. Pentru ele se aplică politicile lor.
 - **Spre Google, pentru reclame.** Google AdMob poate primi identificatorul de publicitate, adresa IP, date despre telefon și despre reclamele văzute. În Uniunea Europeană ți se cere întâi acordul, iar alegerea se schimbă din Setări, „Acordul pentru reclame”. Cu abonament nu se mai cer reclame. Detalii: [cum folosește Google datele](https://policies.google.com/technologies/partner-sites).
 - **Spre Google Play,** pentru abonament și actualizări. Plata o face Google; aplicația nu îți vede cardul, numele sau adresa.
 - **Rapoartele, doar dacă le trimiți.** Un raport conține textul scris de tine, versiunea aplicației, modelul telefonului, versiunea Android și limba. Un raport tehnic conține tipul erorii și locul ei din program, fără mesajul erorii, linkuri sau prețuri. Rapoartele trec prin Cloudflare și devin **publice** pe GitHub, fără numele tău. Se trimit singure numai dacă pornești „Trimite automat rapoartele tehnice”.
@@ -57,7 +57,7 @@ If Android backup is on, the app's database is part of the backup in your Google
 
 ## What leaves the phone
 
-- **To shops and comparison sites.** The app opens your products' pages like a browser. The shop sees what it sees on any visit: IP address, phone model and language. Comparison sites that are on in Settings receive the name or code of the product being searched. Their own policies apply.
+- **To shops and comparison sites.** The app opens your products' pages like a browser. The shop sees what it sees on any visit: IP address, phone model and language. Comparison sites that are on in Settings receive the name or code of the product being searched. So do other online shops, when you add a product and once a week, if “Other stores” is on in Settings. Their own policies apply.
 - **To Google, for ads.** Google AdMob may receive the advertising ID, IP address, phone details and data about the ads you see. In the European Union you are asked for consent first, and you can change it in Settings, “Ad consent”. With a subscription, no ads are requested. Details: [how Google uses data](https://policies.google.com/technologies/partner-sites).
 - **To Google Play,** for the subscription and updates. Google handles the payment; the app never sees your card, name or address.
 - **Reports, only if you send them.** A report contains the text you write, the app version, phone model, Android version and language. A technical report contains the error type and its place in the program, without the error message, links or prices. Reports pass through Cloudflare and become **public** on GitHub, without your name. They are sent on their own only if you turn on “Send technical reports automatically”.
